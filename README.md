@@ -7,7 +7,7 @@ I'm a programming language enthusiast and language-agnostic builder. I love low-
 
 <p align="left">
   <a href="https://tapdeck.tech/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Founder-tapdeck.tech-6C47FF?style=for-the-badge&labelColor=111111" alt="Founder of tapdeck.tech"/>
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Founder-tapdeck.tech-6C47FF?style=flat-square&labelColor=111111" alt="Founder of tapdeck.tech"/>
   </a>
 </p>
 
@@ -19,7 +19,7 @@ I'm a programming language enthusiast and language-agnostic builder. I love low-
 
 <div align="left">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saba-burduli-335126273/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/YOUR_USER_ID)
-[![X](https://img.shields.io/badge/Twitter%20%2F%20X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Comic_Solvency)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saba-burduli-335126273/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/YOUR_USER_ID)
+[![X](https://img.shields.io/badge/Twitter%20%2F%20X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Comic_Solvency)
 </div>
