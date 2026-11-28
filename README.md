@@ -5,21 +5,18 @@ I'm a software engineer and AI explorer building developer tools, open-source pr
 
 I'm a programming language enthusiast and language-agnostic builder. I love low-level systems and researching how things work from software and AI to whatever catches my curiosity.
 
-<p align="left">
-  <a href="https://tapdeck.tech/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Founder-tapdeck.tech-6C47FF?style=flat-square&labelColor=111111" alt="Founder of tapdeck.tech"/>
-  </a>
-</p>
-
 <div align="left">
   <img height="280" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3o4b3ZjaDJwaTN4dXJ4a3Z2aTlvbXlzN2g5bWwxMXoxMjRuMTk0NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/12g53gdURkojug/giphy.gif"/>
 </div>
 
 ## Connect with me
 
-<div align="left">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saba-burduli-335126273/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/YOUR_USER_ID)
-[![X](https://img.shields.io/badge/Twitter%20%2F%20X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Comic_Solvency)
-</div>
+<p align="left">
+  <a href="https://tapdeck.tech/" title="Founder of tapdeck.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tapdeck-dark.svg"><img src="assets/icons/tapdeck-light.svg" width="24" height="24" alt="Founder of tapdeck.tech"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/saba-burduli-335126273/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.svg"><img src="assets/icons/linkedin-light.svg" width="24" height="24" alt="LinkedIn"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://discordapp.com/users/YOUR_USER_ID" title="Discord"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/discord-dark.svg"><img src="assets/icons/discord-light.svg" width="24" height="24" alt="Discord"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/Comic_Solvency" title="X (Twitter)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg"><img src="assets/icons/x-light.svg" width="24" height="24" alt="X (Twitter)"></picture></a>
+</p>
