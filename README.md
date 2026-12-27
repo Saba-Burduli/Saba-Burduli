@@ -7,6 +7,8 @@ I'm a programming language enthusiast and language-agnostic builder. I love low-
 
 Creator of **[Tapdeck ↗](https://tapdeck.tech/)**
 
+Creator of **[Petty ↗](https://petty-mac.vercel.app/)**
+
 <div align="left">
   <img height="280" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3o4b3ZjaDJwaTN4dXJ4a3Z2aTlvbXlzN2g5bWwxMXoxMjRuMTk0NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/12g53gdURkojug/giphy.gif"/>
 </div>
