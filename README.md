@@ -5,6 +5,8 @@ I'm a software engineer and AI explorer building developer tools, open-source pr
 
 I'm a programming language enthusiast and language-agnostic builder. I love low-level systems and researching how things work from software and AI to whatever catches my curiosity.
 
+Creator of **[Groove ↗](https://groove-site.groove-website.workers.dev)**
+
 Creator of **[Tapdeck ↗](https://tapdeck.tech/)**
 
 Creator of **[Petty ↗](https://petty-mac.vercel.app/)**
